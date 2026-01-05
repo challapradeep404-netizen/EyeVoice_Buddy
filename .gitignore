@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+*.whl
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+audio_log.txt
+
+# AI Models (too large for git - users should download separately)
+models/whisper/
+models/gpt4all/
+
+# Build artifacts
+*.spec.bak
+*.zip
+*.exe
+
+# Sensitive files (never commit these!)
+apikey.txt
+credentials.json
+token.json
+token.pickle
+firebase_config.json
+config/credentials.json
+config/credentials_service.json
+config/token.json
+config/token.pickle
+config/firebase_config.json
+*.pem
+*.key
+*.p12
+*_credentials.json
+*_token.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test files
+test_*.py
+test_results.txt
+check_*.py
+debug_*.py
+diagnose_*.py
+
+# Temporary files
+*.tmp
+*.bak
+~*
+.~*
+
+# Documentation builds
+*.docx
+EyeVoice_Buddy_Technical_Documentation.docx
+
+# User data
+user_data/
+screenshots/
